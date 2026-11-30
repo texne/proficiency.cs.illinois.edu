@@ -33,16 +33,16 @@ Detailed information about each exam (e.g. dates) is typically posted several we
 
 ### <a name="next" class="anchor"></a> Next Proficiency Exam Dates and Times
 
-The Fall 2026 proficiency exams will be held in-person at
-our computer-based testing facility ([the CBTF](https://cbtf.engr.illinois.edu/) from Friday August 21st through Tuesday August 25th (including over the weekend).  Use the appropriate link below to 
-sign up for a specific test time and CBTF location on PrairieTest.
+The Spring 2027 proficiency exams will be held in-person at
+our computer-based testing facility ([the CBTF](https://cbtf.engr.illinois.edu/) from Friday January 15th through Tuesday January 20th (including over the weekend), but NOT on the MLK Day holida (Jan 18th).  Use the appropriate link below to 
+sign up for a specific test time and CBTF location on PrairieTest. (Links will appear a couple weeks before the start of the exams.)
 
-   * [CS 101](https://us.prairietest.com/pt/student/course/20075/enroll/101972122224)
-   * [CS 105](https://us.prairietest.com/pt/student/course/20076/enroll/759748915708)
-   * [CS 124](https://us.prairietest.com/pt/student/course/20077/enroll/366241823647)
-   * [CS 128](https://us.prairietest.com/pt/student/course/20078/enroll/387098934310)
-   * [CS 173](https://us.prairietest.com/pt/student/course/20079/enroll/992625197447)
-   * [CS 225](https://us.prairietest.com/pt/student/course/20080/enroll/314303250310)
+   * CS 101
+   * CS 105
+   * CS 124
+   * CS 128
+   * CS 173
+   * CS 225
 
 
 
